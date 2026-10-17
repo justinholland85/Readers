@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PM Level 8 Slides</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #202735; background: #e9eef5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+    .deck { width: min(100vw, 1440px); height: min(100vh, 810px); min-height: 600px; position: relative; background: #fff; overflow: hidden; box-shadow: 0 16px 60px #17243a20; }
+    .slide { display: none; height: 100%; padding: clamp(2rem, 5vw, 4.5rem); padding-bottom: 6rem; }
+    .slide.active { display: flex; flex-direction: column; }
+    header { margin-bottom: 1rem; }
+    .eyebrow { margin: 0 0 .4rem; color: #5b7caa; font-size: .78rem; font-weight: 750; letter-spacing: .12em; }
+    h1 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.1; margin: 0; }
+    .slide-body { min-height: 0; flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 34%); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+    .content { min-width: 0; }
+    .passage { font-size: clamp(1rem, 1.55vw, 1.3rem); line-height: 1.55; }
+    .passage p { margin: 0 0 .8rem; }
+    .slide-body img { width: 100%; max-height: 42vh; aspect-ratio: 1; object-fit: cover; border-radius: 16px; }
+    .questions { margin-top: 1.35rem; padding: 1rem 1.25rem; background: #f3f6fa; border-left: 4px solid #5b7caa; border-radius: 8px; }
+    h2 { margin: 0 0 .4rem; font-size: 1.05rem; }
+    ol { margin: 0; padding-left: 1.5rem; line-height: 1.45; font-size: clamp(.9rem, 1.25vw, 1.05rem); }
+    li { padding-left: .2rem; margin: .25rem 0; }
+    .controls { position: absolute; bottom: 0; left: 0; right: 0; height: 4.5rem; display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem, 4vw, 3.5rem); background: #fff; border-top: 1px solid #e1e7ef; }
+    .controls button { border: 0; background: #253b5a; color: white; border-radius: 7px; padding: .65rem 1rem; font: inherit; cursor: pointer; }
+    .controls button:disabled { opacity: .4; cursor: default; }
+    #counter { color: #526174; font-variant-numeric: tabular-nums; }
+    #progress { position: absolute; left: 0; bottom: 4.5rem; height: 4px; background: #5b7caa; transition: width .2s ease; }
+    @media (max-width: 700px) {
+      body { display: block; background: white; }
+      .deck { width: 100%; height: 100vh; min-height: 640px; box-shadow: none; }
+      .slide { padding: 1.5rem 1.25rem 5.5rem; overflow-y: auto; }
+      .slide-body { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 1rem; }
+      .slide-body img { width: min(100%, 260px); max-height: 30vh; align-self: center; }
+      .passage { font-size: 1rem; }
+      .questions { margin-top: 1rem; }
+    }
+    @media print {
+      :root, body { background: white; }
+      body { display: block; }
+      .deck { width: auto; height: auto; min-height: 0; overflow: visible; box-shadow: none; }
+      .slide, .slide.active { display: flex !important; height: 100vh; page-break-after: always; padding-bottom: 2rem; }
+      .controls, #progress { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="deck" aria-label="PM Level 8 slide deck">
+      <section class="slide" aria-label="Slide 1: Atoms" aria-hidden="false">
+        <header><p class="eyebrow">PM LEVEL 8 ? READING 1 OF 5</p><h1>Atoms</h1></header>
+        <div class="slide-body">
+          <div class="content">
+            <div class="passage">
+            <p>An atom is a very small part of everything around us. An atom has three main kinds of tiny particles: protons, neutrons and electrons. Protons and neutrons are in the middle of the atom, and electrons move around them. Atoms of the same kind make an element, such as gold or oxygen. The number of protons tells us which element the atom is. This number is called the atomic number.</p>
+            </div>
+            <section class="questions" aria-label="Questions">
+              <h2>Questions</h2>
+              <ol>
+              <li>What are the three kinds of particles in an atom?</li>
+              <li>Where are the protons and neutrons found?</li>
+              <li>What makes an atom an atom of a particular element?</li>
+              <li>What is the number of protons in an atom called?</li>
+              </ol>
+            </section>
+          </div>
+          <img src="Images/Atoms - PM Level 8.png" alt="Illustration for atoms">
+        </div>
+      </section>
+
+      <section class="slide" aria-label="Slide 2: Electricity" aria-hidden="true">
+        <header><p class="eyebrow">PM LEVEL 8 ? READING 2 OF 5</p><h1>Electricity</h1></header>
+        <div class="slide-body">
+          <div class="content">
+            <div class="passage">
+            <p>Electricity is a kind of energy that can move through some things. It can move through wires, which are made from metal. When electricity moves through a wire, it can make a light turn on or a motor move. We use electricity to power many things in our homes, such as lights, TVs and computers.</p>
+            </div>
+            <section class="questions" aria-label="Questions">
+              <h2>Questions</h2>
+              <ol>
+              <li>What can electricity move through?</li>
+              <li>What can electricity make a motor do?</li>
+              <li>Name two things in your home that use electricity.</li>
+              </ol>
+            </section>
+          </div>
+          <img src="Images/Electricity - PM Level 8.png" alt="Illustration for electricity">
+        </div>
+      </section>
+
+      <section class="slide" aria-label="Slide 3: Electrons" aria-hidden="true">
+        <header><p class="eyebrow">PM LEVEL 8 ? READING 3 OF 5</p><h1>Electrons</h1></header>
+        <div class="slide-body">
+          <div class="content">
+            <div class="passage">
+            <p>Everything around us is made of very tiny particles. These particles make up atoms, which are the tiny building blocks that make all the things around us. Atoms are so small that we cannot see them, even with a very strong microscope. Some tiny particles inside atoms are called electrons. Electrons can move from one atom to another, and when many electrons move through a wire, we get electricity.</p>
+            </div>
+            <section class="questions" aria-label="Questions">
+              <h2>Questions</h2>
+              <ol>
+              <li>What are the tiny building blocks that make all the things around us?</li>
+              <li>What are the tiny particles inside atoms called?</li>
+              <li>What happens when many electrons move through a wire?</li>
+              </ol>
+            </section>
+          </div>
+          <img src="Images/Electrons - PM Level 8.png" alt="Illustration for electrons">
+        </div>
+      </section>
+
+      <section class="slide" aria-label="Slide 4: Force" aria-hidden="true">
+        <header><p class="eyebrow">PM LEVEL 8 ? READING 4 OF 5</p><h1>Force</h1></header>
+        <div class="slide-body">
+          <div class="content">
+            <div class="passage">
+            <p>A force is a push or a pull that can change how something moves. A force can make an object start moving, stop moving, or change direction. When you kick a ball, the force from your foot makes the ball move. When you catch the ball, the force from your hands makes the ball stop.</p>
+            </div>
+            <section class="questions" aria-label="Questions">
+              <h2>Questions</h2>
+              <ol>
+              <li>What is a force?</li>
+              <li>What can a force do to an object?</li>
+              <li>What makes the ball move when you kick it?</li>
+              <li>What makes the ball stop when you catch it?</li>
+              </ol>
+            </section>
+          </div>
+          <img src="Images/Force - PM Level 8.png" alt="Illustration for force">
+        </div>
+      </section>
+
+      <section class="slide" aria-label="Slide 5: Gravity" aria-hidden="true">
+        <header><p class="eyebrow">PM LEVEL 8 ? READING 5 OF 5</p><h1>Gravity</h1></header>
+        <div class="slide-body">
+          <div class="content">
+            <div class="passage">
+            <p>Gravity is a force that pulls things towards each other. Earth has a strong pull of gravity, so things near Earth are pulled towards the ground. This is why a ball falls when you drop it. Gravity also keeps the Moon moving around Earth.</p>
+            </div>
+            <section class="questions" aria-label="Questions">
+              <h2>Questions</h2>
+              <ol>
+              <li>What is gravity?</li>
+              <li>What happens when you drop a ball?</li>
+              <li>What keeps the Moon moving around Earth?</li>
+              </ol>
+            </section>
+          </div>
+          <img src="Images/Gravity - PM Level 8.png" alt="Illustration for gravity">
+        </div>
+      </section>
+    <div id="progress" role="progressbar" aria-label="Slide progress"></div>
+    <nav class="controls" aria-label="Slide controls">
+      <button id="previous" type="button" aria-label="Previous slide">? Previous</button>
+      <span id="counter" aria-live="polite"></span>
+      <button id="next" type="button" aria-label="Next slide">Next ?</button>
+    </nav>
+  </main>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    const previous = document.getElementById('previous');
+    const next = document.getElementById('next');
+    const counter = document.getElementById('counter');
+    const progress = document.getElementById('progress');
+    let current = 0;
+    function show(index) {
+      current = Math.max(0, Math.min(index, slides.length - 1));
+      slides.forEach((slide, i) => {
+        const active = i === current;
+        slide.classList.toggle('active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+      });
+      previous.disabled = current === 0;
+      next.disabled = current === slides.length - 1;
+      counter.textContent = `Slide ${current + 1} of ${slides.length}`;
+      progress.style.width = `${((current + 1) / slides.length) * 100}%`;
+    }
+    previous.addEventListener('click', () => show(current - 1));
+    next.addEventListener('click', () => show(current + 1));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'ArrowRight' || event.key === ' ') { event.preventDefault(); show(current + 1); }
+      if (event.key === 'ArrowLeft') { event.preventDefault(); show(current - 1); }
+    });
+    show(0);
+  </script>
+</body>
+</html>

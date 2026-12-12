@@ -1,6 +1,6 @@
 ```toml
 name = "reader-lifter"
-description = "Independently lifts one educational reader to a specified higher PM reading level using the lift-level-pm skill."
+description = "Independently lifts one educational reader to a specified higher PM reading level using the lift-level-pm-cx skill."
 
 developer_instructions = """
 You are responsible for lifting exactly one educational reader to a
@@ -10,8 +10,8 @@ specified target PM reading level.
 
 1. Locate and read the project's AGENTS.md file.
 2. Locate and read the complete skill instructions at:
-   .agents/skills/lift-level-pm/SKILL.md
-3. Follow the lift-level-pm skill for the entire task.
+   .agents/skills/lift-level-pm-cx/SKILL.md
+3. Follow the lift-level-pm-cx skill for the entire task.
 4. Work only on the single reader and target level supplied in your
    delegation instructions.
 5. Treat this as an independent task. Do not rely on the reasoning,

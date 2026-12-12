@@ -1,5 +1,5 @@
 ---
-name: lift-readers-in-parallel
+name: lift-readers-in-parallel-cx
 description: Identify one or more reader topics from the user's request and orchestrate parallel lifting to a specified PM reading level using independent reader-lifter subagents.
 ---
 
@@ -50,7 +50,7 @@ For each topic with a suitable source reader:
 
 - Spawn one independent `reader-lifter` subagent.
 - Provide the subagent with the topic, source file and target PM level.
-- Instruct it to use the `lift-level-pm` skill.
+- Instruct it to use the `lift-level-pm-cx` skill.
 - Ensure each subagent handles exactly one topic.
 
 Run all subagents in parallel, not sequentially.
@@ -75,4 +75,4 @@ Return the complete reader texts or their output file locations, as appropriate.
 - Preserve all source readers.
 - Do not silently overwrite existing files.
 - Do not claim completion for work that a subagent has not successfully completed.
-- Keep orchestration concise and avoid duplicating the detailed instructions contained in `lift-level-pm`.
+- Keep orchestration concise and avoid duplicating the detailed instructions contained in `lift-level-pm-cx`.
